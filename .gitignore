@@ -1,0 +1,6 @@
+dataset_split/
+models/
+*.pkl
+*.keras
+mimic2.zip
+clinical-data-from-the-mimic-ii-database*/
