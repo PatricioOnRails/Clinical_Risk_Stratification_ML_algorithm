@@ -302,7 +302,7 @@ A `requirements.txt` with pinned versions is included in the repository root.
 
 ## License and Data Access
 
-The code in this repository is released under the **Apache 2.0 License**.
+The code in this repository is released under the **Apache License 2.0**.
 
 The MIMIC-II dataset is subject to the PhysioNet Credentialed Health Data License. You must apply for access at [physionet.org](https://physionet.org/content/mimic2-iaccd/1.0/) and agree to the data use terms before downloading any files. **Do not share or redistribute the data.**
 
